@@ -1,0 +1,19 @@
+app/service.py
+  s_cd6b5e045fe61c::t_d799359b5a4320 13,16-19,56-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2a0b3e5f726e452b2dee738f2447d4c14e8ed042",
+  "prompts": {},
+  "sessions": {
+    "s_cd6b5e045fe61c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c164-220e-7a21-903a-6cc33808d58b",
+        "model": "unknown"
+      },
+      "human_author": "dmitrii.zagniboroda <dmitrii.zagniboroda@eckoh.com>"
+    }
+  }
+}
